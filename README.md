@@ -1,5 +1,11 @@
 # UTM Location Optimisation - IEEE SPACE 2026 
 
+## Introduction
+ 
+The emergence of Urban Air Mobility (UAM) using electric Vertical Takeoff and Landing (eVTOL) aircraft makes the strategic placement of vertiports a key infrastructure planning problem. This paper proposes a Mixed Integer Linear Programming (MILP) framework for vertiport location optimization that minimizes network-wide travel cost and time while accounting for passenger mode choice between ground taxi and eVTOL transport and temporal variations in traffic demand. A Binary Logit model is integrated with the hub-location formulation to capture realistic passenger behavior. The framework is evaluated using the LEHD Origin–Destination Employment Statistics (LODES) dataset for the state of Ohio, illustrating how passenger choice and time-varying demand influence optimal vertiport placement and the resulting travel-time benefits of eVTOL-based mobility.
+ 
+**Index Terms:** Urban Air Mobility, eVTOL Air taxi, Vertiport, Location Optimization
+
 ## Files
 
 Following Files:
